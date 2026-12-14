@@ -1,0 +1,19 @@
+/* Farben wie in der App (CLAUDE.md: eigene Optik) */
+:root { --bg:#F6F2EC; --text:#1E2B2F; --muted:#5B666A; --accent:#1F6F6B; --mark:#FBEBDD; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#14201F; --text:#ECE8E2; --muted:#B5BEC0; --accent:#7CC4BE; --mark:#5A3E22; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font: 1.0625rem/1.6 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.app { color:var(--accent); font-weight:600; margin:0; }
+h1 { font-size:2rem; line-height:1.2; margin:.25rem 0 .5rem; }
+h2 { font-size:1.25rem; margin:2rem 0 .5rem; }
+.stand { color:var(--muted); }
+ul { padding-left:1.25rem; }
+li { margin:.35rem 0; }
+a { color:var(--accent); }
+/* Platzhalter, die vor dem Veröffentlichen ersetzt werden müssen */
+.offen { background:var(--mark); border-radius:4px; padding:0 .2em; }
+footer { margin-top:3rem; padding-top:1rem; border-top:1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
